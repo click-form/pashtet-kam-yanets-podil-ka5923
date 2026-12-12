@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про нас — Паштетъ</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">Паштетъ</a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" class="active" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="mobile-menu-toggle" type="button" aria-label="Відкрити меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <header class="page-header">
+        <h1 data-i18n="about_heading">Про заклад</h1>
+        <p class="page-lead" data-i18n="about_lead">Формати обслуговування, відгуки гостей та атмосфера закладу.</p>
+      </header>
+
+      <div class="editorial-content">
+        <p data-i18n="about_p1">«Паштетъ» поєднує в собі риси піцерії, бару, кафе, кав'ярні, пабу та ресторану. Відвідувачам пропонуються сніданки, обіди та вечері. Заклад приймає гостей щодня з 10:00 до 23:00.</p>
+        <p data-i18n="about_p2">За даними 545 відгуків на Google Maps, заклад має середній рейтинг 4.4 та діапазон цін 200–400 ₴. Гості відзначають приємне обслуговування, смачну їжу та зручне розташування.</p>
+        <p data-i18n="about_p3">Доступні формати послуг включають літній майданчик, доставку, їжу із собою та обслуговування в залі.</p>
+      </div>
+
+      <section class="reviews-section">
+        <h2 data-i18n="reviews_title">Що кажуть відвідувачі</h2>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">«Досить затишний заклад з смачною їжею привітнім персоналом.»</p>
+            <span class="review-source" data-i18n="review_source">Відгук з Google Maps</span>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">«Були у відпустці в Кам'янець Подільському, були в багатьох закладах, але цей сподобався найбільше, дуже приємний персонал, дуже смачно готують.»</p>
+            <span class="review-source" data-i18n="review_source">Відгук з Google Maps</span>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">«Дуже смачно, доволі швидко подають всі блюда, гарний вибір, приємне обслуговування!»</p>
+            <span class="review-source" data-i18n="review_source">Відгук з Google Maps</span>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Паштетъ</p>
+        <p class="footer-address">проспект Грушевського, 31, Кам'янець-Подільський, Хмельницька область, Україна, 32301</p>
+      </div>
+      <div class="footer-hours">
+        <p data-i18n="footer_hours_title">Години роботи:</p>
+        <p>10:00 – 23:00 (щодня)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
